@@ -9,6 +9,7 @@
 
   2022/6/8: 公開版作成
   2026/12/19: ライセンスの記載を追加 [ClaudeCode加筆]
+  2026/12/19: 改名: term-dat.gp からsimple-factor4n1.gpへ変更。
 */
 
 /*
@@ -80,15 +81,15 @@ Arctan関係式の探索に用いる「x^2+1」の素因数分解の表を作成
 
 Nで表の作成範囲を指定してください。
 
-   echo "N=10^4;for(i=2,N,bun(i));"  | gp -q ./term-dat.gp
+   echo "N=10^4;for(i=2,N,bun(i));"  | gp -q ./simple-factor4n1.gp
 
 最大の素数を指定したい場合はPで最大の素数を指定してください。
 
-   echo "N=10^4;P=65536;for(i=2,N,bun_u_lim(i,P));"  | gp -q ./term-dat.gp
+   echo "N=10^4;P=65536;for(i=2,N,bun_u_lim(i,P));"  | gp -q ./simple-factor4n1.gp
 
 分数も含める場合は、以下のようにしてください。
 
-   echo "N=10^3;P=140;for(i=2,N,for(j=1,i-1,if(gcd(i,j)==1,bun_u_lim(i/j,P))));" | gp -q term-dat.gp
+   echo "N=10^3;P=140;for(i=2,N,for(j=1,i-1,if(gcd(i,j)==1,bun_u_lim(i/j,P))));" | gp -q simple-factor4n1.gp
 
 以上です。
 */
