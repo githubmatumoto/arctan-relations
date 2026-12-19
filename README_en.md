@@ -270,7 +270,12 @@ Then generate it with the following command.
 $ gzip -dc 3k-* 64k-* | sort -n | uniq > 3k-all-64k-all.dat
 ```
 
-# 5. License
+# 5. Official Distribution
+This is the official repository for this project. Please download the latest version from the official URLs below.
+
+https://github.com/githubmatumoto/arctan-relations
+
+# 6. License
 
 Copyright (C) 2026 MATSUMOTO Ryuji <matsumoto.ryuji959(AT)mail.kyutech.jp>
 

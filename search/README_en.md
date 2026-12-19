@@ -29,11 +29,7 @@ After installing it, run
 
 ## 2.2. Compiling
 
-Download the source code from
-
-https://github.com/githubmatumoto/arctan-relations/search
-
-and run the make command.
+Run the make command.
 
 > $ make
 

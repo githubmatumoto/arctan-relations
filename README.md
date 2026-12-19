@@ -274,8 +274,12 @@ http://ftp.ai.kyutech.ac.jp/Numbers/atan/e14-64k/
 $ gzip -dc 3k-* 64k-* | sort -n | uniq > 3k-all-64k-all.dat
 ```
 
+# 5. 一次配布サイト
+本リポジトリが一次配布元です。最新版は以下の公式URLよりダウンロードしてください。
 
-# 5. ライセンス
+https://github.com/githubmatumoto/arctan-relations
+
+# 6. ライセンス
 
 Copyright (C) 2026 松元隆二 <matsumoto.ryuji959(AT)mail.kyutech.jp>
 

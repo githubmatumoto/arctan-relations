@@ -31,11 +31,7 @@ last updated : 2026年12月19日 (JST)
 
 ## 2.2. コンパイル
 
-ソースコードを
-
-https://github.com/githubmatumoto/arctan-relations/search
-
-からダウンロードし、makeコマンドを実行してください。
+makeコマンドを実行してください。
 
 > $ make
 
