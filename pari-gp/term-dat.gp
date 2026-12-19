@@ -1,14 +1,14 @@
 \\ -*- gp-script -*-
 /*
-  ライセンス: GPL
-  作者: 松元隆二 (matsumoto(AT)tech-i.kyutech.ac.jp)
-  last updated : 2022/06/08 (JST)
+  License: GNU General Public License v2.0 or later (SPDX-License-Identifier: GPL-2.0-or-later)
+  作者: 松元隆二 (matsumoto.ryuji959(AT)mail.kyutech.jp)
+  last updated : 2026年12月19日 (JST)
 
   PARI/GPが必要です。
     http://pari.math.u-bordeaux.fr/
 
-2022/6/8: 公開版作成
-
+  2022/6/8: 公開版作成
+  2026/12/19: ライセンスの記載を追加 [ClaudeCode加筆]
 */
 
 /*
@@ -19,11 +19,11 @@ Arctan関係式の探索に用いる「x^2+1」の素因数分解の表を作成
 
 補足: 他の自作プログラムの関係でnは逆数(1/n)として扱います.
 
-  1. n^2+1を素因数分解する。 
-     - bun(n):  
+  1. n^2+1を素因数分解する。
+     - bun(n):
 
   2.  分母(n)^2+分子(n)^2を計算する。
-     - bun_u(n):  
+     - bun_u(n):
 
   3. 上記bun_u(n)に追加で最大の素因数引数を指定。
      素因数がlimを越えたら何も表示しない。
@@ -94,9 +94,9 @@ Nで表の作成範囲を指定してください。
 */
 
 \\ 整数の逆数のみ。
-bun(n) = 
+bun(n) =
 {
-	local(v,i,j,s);	
+	local(v,i,j,s);
 	v = factor(n^2+1);\\因数分解
 	s = matsize(v);\\大きさを取得
 	print1(n);
@@ -115,9 +115,9 @@ bun(n) =
 
 \\ 整数の逆数以外でも可
 
-bun_u(n) = 
+bun_u(n) =
 {
-	local(v,i,j,s);	
+	local(v,i,j,s);
 
 	\\ numerator()   : 分子
 	\\ denominator() : 分母
@@ -139,9 +139,9 @@ bun_u(n) =
 }
 
 \\ 素因数がlimより大きい場合は何も表示しない。
-bun_u_lim(n,lim) = 
+bun_u_lim(n,lim) =
 {
-	local(v,i,j,s);	
+	local(v,i,j,s);
 
 	\\ numerator()   : 分子
 	\\ denominator() : 分母
@@ -151,7 +151,7 @@ bun_u_lim(n,lim) =
 
 	\\ limitより大きいなら何も表示しない。
 	if(v[s[1],1] >lim, return (0));
-	
+
 	print1(n);
 	i=1;
 	while(i<=s[1],
