@@ -1,0 +1,19 @@
+# GitHub 公開用の .gitignore (2026/12/14)
+# ビルドで生成される実行ファイル・オブジェクト
+comb4n1
+comb4n1_re
+*.o
+
+# エディタのバックアップ
+*~
+
+# Emacs の自動保存ファイル
+\#*#
+
+# 非公開: 作業ログ、修正前のバックアップ、Claude Code 用の指示
+LOG.txt
+CLAUDE.md
+.claude/
+TODO.txt
+out000.txt
+out*.dat

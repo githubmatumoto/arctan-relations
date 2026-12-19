@@ -1,0 +1,20 @@
+# ビルドで生成される実行ファイル・オブジェクト
+pell4n1-gmp
+pell4n1-gmp_re
+pell4n1-pari
+pell4n1-pari_re
+*.o
+out000.txt
+out*.dat
+
+# エディタのバックアップ
+*~
+
+# Emacs の自動保存ファイル
+\#*#
+
+# 非公開: 作業ログ、修正前のバックアップ、Claude Code 用の指示
+LOG.txt
+CLAUDE.md
+.claude/
+TODO.txt

@@ -1,12 +1,17 @@
-\\ -*- sh -*-
+\\ -*- gp-script -*-
 /*
-  作者: 松元隆二 (matsumoto(AT)tech-i.kyutech.ac.jp)
-  last updated : 2016/11/03 (JST)
+  License: GNU General Public License v2.0 or later (SPDX-License-Identifier: GPL-2.0-or-later)
+  作者: 松元隆二 (matsumoto.ryuji959(AT)mail.kyutech.jp)
+  last updated : 2026年12月19日 (JST)
 
-  ファイル「atan_solver_check.gp」のサンプルで, 特別な式を掲載したものです。
+  ファイル「atan_solve_check.gp」のサンプルで, 特別な式を掲載したものです。
 
+更新履歴:
   2015/1/13: 初版公開(maybe)
   2016/11/3: 既知の4公式は手作業でsort時に順番間違ったようなので修正。
+  2026/11/25: 語句修正
+  2026/11/25: Claude Code を用いて文章校正
+  2026/12/19: ライセンスの記載を追加 [ClaudeCode加筆]
 */
 
 print("# 含まれるa(1/x)のxが大きいbase5 (Joerg Arndtさんの評価値)");
@@ -59,7 +64,7 @@ print("\n# K*(pi/4) = atan(1/X) .. でKが大きい式");
 
 /*
 作業メモ:
-注意:pluto-mearge-6*.DAT, conv_atan_check.plは非公開ファイル
+注意:pluto-mearge-6*.DAT, conv-atan_check.plは非公開ファイル
 cat pluto-mearge-6*.DAT | awk -F, '{if($3 >= 36) print $0}' | sort -n -t, -k3 -r > tmp.txt
 cat tmp.txt | perl ~/2n1/search/conv-atan_check.pl -s | awk '{print "atan_solver("$1");"}' > tmp2.txt
 */

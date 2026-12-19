@@ -1,0 +1,28 @@
+# GitHub 公開用の .gitignore (2026/12/14)
+# ビルドで生成される実行ファイル・オブジェクト
+sieve4n1
+sieve4n1lim
+sieve4n1u
+sieve4n1lim_cuda
+sieve4n1lim_sub
+sieve4n1lim_gpuemu
+*.o
+
+# エディタのバックアップ
+*~
+
+# Emacs の自動保存ファイル
+\#*#
+
+# 非公開: 作業ログ、修正前のバックアップ、Claude Code 用の指示
+LOG.txt
+CLAUDE.md
+.claude/
+TODO.txt
+ncu-report-sass.csv
+cuda-log.txt
+ncu-report.ncu-repz
+ncu-report.txt
+ncu-report-cuda.csv
+out000.txt
+out*.dat

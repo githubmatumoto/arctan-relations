@@ -1,0 +1,11 @@
+# GitHub 公開時に含めないファイル
+CLAUDE.md
+TODO.txt
+LOG.txt
+.claude/
+
+# エディタのバックアップ
+*~
+
+# Emacs の自動保存ファイル
+\#*#

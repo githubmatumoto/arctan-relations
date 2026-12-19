@@ -1,0 +1,13 @@
+# GitHub 公開時に含めないファイル [ClaudeCode加筆]
+CLAUDE.md
+LOG.txt
+TODO.txt
+RECHECK.txt
+.claude/
+
+# ビルド・実行による生成物
+*.o
+factor4n1-pari
+factor4n1-gmp
+out*.dat
+out000.txt

@@ -1,0 +1,24 @@
+# ビルドで生成される実行ファイル・オブジェクト
+search2
+search2_re
+*.o
+out000.txt
+out*.dat
+
+# 素因数分解表: サンプルの2つだけ公開し、それ以外は非公開 (大きいファイルを含む)
+*.dat
+!nC3_64k-64bit-sort.dat
+!nC3-e2-p32-m65536.dat
+BIG-DAT/
+
+# エディタのバックアップ
+*~
+
+# Emacs の自動保存ファイル
+\#*#
+
+# 非公開: 作業ログ、修正前のバックアップ、Claude Code 用の指示
+LOG.txt
+CLAUDE.md
+.claude/
+TODO.txt

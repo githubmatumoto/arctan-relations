@@ -1,0 +1,40 @@
+# [ClaudeCode加筆] GitHub 公開用の .gitignore (2026/12/01)
+
+# ビルドで生成される実行ファイル・オブジェクト
+AtanList
+AtanList_re
+AtanList_mt
+AtanList_mt_re
+pari_atan_solve
+pari_atan_solve_u
+*.o
+out000.txt
+out*.dat
+
+# [ClaudeCode加筆] make で生成するヘッダ (gp が必要)。atan_solve_legacy.c は gp2c の生成物だが公開する
+plist-64k.h
+two_squares-64k.h
+
+# エディタのバックアップ
+*~
+# [ClaudeCode加筆] 2026/12/09 Emacs の自動保存ファイル
+\#*#
+
+# 素因数分解表: サンプルの2つだけ公開し、それ以外は非公開 (大きいファイルを含む)
+*.dat
+!nC3_64k-64bit-sort.dat
+!nC3-e2-p32-m65536.dat
+# [ClaudeCode加筆] 2026/12/04 素数表 (-p で読む)。svn には入れるが git では公開しない。
+# make two_squares_tb-64k.csv two_squares_tb-10m.csv で作れる (gp が必要)。
+# [ClaudeCode加筆] 2026/12/05 拡張子を .dat から .csv に変更
+two_squares_tb-*.csv
+
+# 非公開: 作業ログ、修正前のバックアップ、Claude Code 用の指示
+LOG.txt
+ORG/
+CLAUDE.md
+.claude/
+TODO.txt
+# [ClaudeCode加筆] 2026/12/09 メモと補助スクリプト (svn にはあるが git では公開しない)
+RECHECK.txt
+script/
