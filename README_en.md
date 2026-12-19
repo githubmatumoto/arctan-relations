@@ -248,7 +248,7 @@ Note: The naming convention of the factorization table files differs depending o
 Large factorization tables are available on [the author's website](https://www.pluto.ai.kyutech.ac.jp/~matumoto/syumi.html#pi) (in Japanese).
 
 - 3k-all-64k-all.dat<BR>
-  The data used for the performance measurements in the READMEs of search and search2. Download it from [here](http://ftp.ai.kyutech.ac.jp/Numbers/atan/github-sample/). It is 3.7 GB after decompression.
+  The data used for the performance measurements in the READMEs of AtanList and search2. Download it from [here](http://ftp.ai.kyutech.ac.jp/Numbers/atan/github-sample/). It is 3.7 GB after decompression.
 
 You can also generate this file as follows. First, download all of the following files.
 

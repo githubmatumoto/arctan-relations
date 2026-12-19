@@ -252,7 +252,7 @@ PARI/GPやGMPは使っていません。オプションも最低限しか実装�
 大規模な素因数分解表は[筆者のホームページ](https://www.pluto.ai.kyutech.ac.jp/~matumoto/syumi.html#pi)で公開しています。
 
 - 3k-all-64k-all.dat<BR>
-  search と search2 の README で速度評価に用いているデータです。[こちら](http://ftp.ai.kyutech.ac.jp/Numbers/atan/github-sample/)からダウンロードしてください。展開後のサイズは3.7 GBです。
+  AtanList と search2 の README で速度評価に用いているデータです。[こちら](http://ftp.ai.kyutech.ac.jp/Numbers/atan/github-sample/)からダウンロードしてください。展開後のサイズは3.7 GBです。
 
 このファイルは、次の手順で生成することもできます。まず、以下のファイルをすべてダウンロードしてください。
 
