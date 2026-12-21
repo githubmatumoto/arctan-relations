@@ -10,7 +10,7 @@ The tables are used by AtanList, a separate program.
 
 sieve4n1 sieves x^2+1 (n ≤ x < m) with the primes up to max_prime. It prints every x for which
 x^2+1 is (estimated to be) a product of primes ≤ max_prime only.
-For the details of the algorithm, see the references in the [README_en.md in the parent directory](../README_en.md#section2-3). It is implemented with multiple threads.
+For the details of the algorithm, see the references in the [README_en.md in the parent directory](../README_en.md#sieve). It is implemented with multiple threads.
 
 Japanese version: [README.md](README.md)
 

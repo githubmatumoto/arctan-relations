@@ -9,7 +9,7 @@ last updated : 2026年12月18日 (JST)
 
 x^2+1 (n ≤ x < m) を max_prime 以下の素数でフルイにかけ、x^2+1 が max_prime 以下の素数だけで
 素因数分解できる (と推定される) x を出力するプログラムです。
-具体的なアルゴリズムは[上位ディレクトリのREADME.md](../README.md#section2-3)の文献をご参照ください。マルチスレッドで実装しています。
+具体的なアルゴリズムは[上位ディレクトリのREADME.md](../README.md#sieve)の文献をご参照ください。マルチスレッドで実装しています。
 
 English version: [README_en.md](README_en.md)
 

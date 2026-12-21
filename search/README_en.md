@@ -3,11 +3,11 @@
 by MATSUMOTO Ryuji
 
 First release: December 1, 2026 (JST)<BR>
-Last updated: December 19, 2026 (JST)
+Last updated: December 21, 2026 (JST)
 
 # 1. Introduction
 
-This program searches for arctan relations for pi (Machin-like formulas) based on factorization tables. It uses common prime factors as markers for the search. For details of the algorithm, please refer to the references in the [README_en.md in the parent directory](../README_en.md#section1-2).
+This program searches for arctan relations for pi (Machin-like formulas) based on factorization tables. It uses common prime factors as markers for the search. For details of the algorithm, please refer to the references in the [README_en.md in the parent directory](../README_en.md#stormer).
 
 # 2. How to compile
 
@@ -68,7 +68,7 @@ To view README_en.md in a browser, use an editor or a browser extension that can
 
 ## 3.1. Bundled factorization tables
 
-The program takes a factorization table as input data. Small factorization tables are bundled with the source code as samples. For the contents of the bundled tables and how to obtain large factorization tables, see "4. Available factorization tables" in the [README_en.md in the parent directory](../README_en.md#section4); for the data format, see "2. Programs for building factorization tables" in the [README_en.md in the parent directory](../README_en.md#section2). For the mathematical meaning of the factorization tables, see reference [1] in the [README_en.md in the parent directory](../README_en.md#section1-2).
+For the details of the bundled factorization tables nC3-e2-p32-m65536.dat and nC3_64k-64bit-sort.dat, their mathematical meaning, and the data format, see the [README_en.md in the parent directory](../README_en.md#exist_factor_table).
 
 ## 3.2. Example 1: formulas in which every X in arctan(X) is the reciprocal of an integer (numerator 1)
 
@@ -97,7 +97,7 @@ The following line is used as an example.
 - 4th field "2": the smallest value of 1/X among the terms.
 - 5th field "2": the multiple of pi/4 on the left-hand side. In this example the equation is "pi/4 * 2 = +3*a(1/2)+1*a(1/5)-1*a(1/57)". In most cases this value is 1, but occasionally it is 2 or more.
 - 6th field "+3*a(1/2)+1*a(1/5)-1*a(1/57).": the right-hand side of the arctan relation.
-- 7th field "[5, 13]": the common prime factors. For details, see reference [1] in the [README_en.md in the parent directory](../README_en.md#section1-2).
+- 7th field "[5, 13]": the common prime factors. For details, see reference [1] in the [README_en.md in the parent directory](../README_en.md#stormer).
 
 The program makes the log file out000.txt in the current directory. If out000.txt exists, the next run is an error, so delete it before the next run (see "3.6. Output files").
 

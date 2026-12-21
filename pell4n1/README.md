@@ -7,7 +7,7 @@ last updated : 2026年12月18日 (JST)
 
 円周率のarctan関係式(Machin-like formula)を探索するときに用いるx²+1 型整数の素因数分解表を作成するプログラムpell4n1です。別提供のプログラムAtanListで用います。
 
-具体的なアルゴリズムは[上位ディレクトリのREADME.md](../README.md#section2-4)の文献をご参照ください。Størmer の方法です。
+具体的なアルゴリズムは[上位ディレクトリのREADME.md](../README.md#pell)の文献をご参照ください。Størmer の方法です。
 
 x ≥ 2 について、x²+1 の素因数が 2 と 4n+1 型素数だけになる x を、
 ペル方程式 x² − D y² = −1 の最小解（√D の連分数）から探索します。

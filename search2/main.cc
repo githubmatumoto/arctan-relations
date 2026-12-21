@@ -114,8 +114,8 @@ void help()
            "  a(u/x) は arctan(u/x)。k*π/4 が右辺に等しい (-z が無ければ k >= 1 のものだけ)。\n"
            "\n"
            "例:\n"
-           "  %s 4 30 2 -i nC3_64k-64bit-sort.dat\n"
-           "  cat nC3_64k-64bit-sort.dat nC3-e2-p32-m65536.dat | %s 8 65521 3\n",
+           "  ./%s 4 30 2 -i nC3_64k-64bit-sort.dat\n"
+           "  cat nC3_64k-64bit-sort.dat nC3-e2-p32-m65536.dat | ./%s 8 65521 3\n",
            g_prog, MAX_THREADS, BUILTIN_MAX_PRIME, MAX_DEPTH, BUILTIN_MAX_PRIME, g_prog, g_prog);
   else
     help_en();
@@ -219,8 +219,8 @@ void help_en()
            "  a(u/x) is arctan(u/x); k*pi/4 equals the right side (only k >= 1 without -z).\n"
            "\n"
            "Examples:\n"
-           "  %s 4 30 2 -i nC3_64k-64bit-sort.dat\n"
-           "  cat nC3_64k-64bit-sort.dat nC3-e2-p32-m65536.dat | %s 8 65521 3\n",
+           "  ./%s 4 30 2 -i nC3_64k-64bit-sort.dat\n"
+           "  cat nC3_64k-64bit-sort.dat nC3-e2-p32-m65536.dat | ./%s 8 65521 3\n",
            g_prog, MAX_THREADS, BUILTIN_MAX_PRIME, MAX_DEPTH, BUILTIN_MAX_PRIME, g_prog, g_prog);
 }
 

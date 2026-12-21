@@ -3,7 +3,7 @@
 by MATSUMOTO Ryuji
 
 First version: December 18, 2026 (JST)<BR>
-Last updated: December 19, 2026 (JST)
+Last updated: December 21, 2026 (JST)
 
 <!-- [ClaudeCode加筆] 本ファイルは全体を ClaudeCode が作成した (README.md の英訳)。 -->
 
@@ -17,7 +17,7 @@ This program searches arctan relations for pi (Machin-like formulas)
 
 from tables of prime factorizations. It uses the method that takes common primes as landmarks (Størmer's method).
 
-For the details of the algorithm, see the references in the [README_en.md in the parent directory](../README_en.md#section1-2).
+For the details of the algorithm, see the references in the [README_en.md in the parent directory](../README_en.md#stormer).
 
 This program is a rewrite from scratch of the older program AtanList. For the differences, see "6. Differences from the older program AtanList".
 
@@ -85,7 +85,7 @@ The help text (-h) and the messages about wrong arguments are in Japanese if the
 
 ## 3.3. Example 1: formulas in which every X of arctan(X) is the reciprocal of an integer (numerator 1)
 
-This example uses the bundled factor table nC3_64k-64bit-sort.dat. For the data, see "5. Factor tables".
+This example uses the bundled factor table nC3_64k-64bit-sort.dat. For the details of the factor tables, see the [README_en.md in the parent directory](../README_en.md#exist_factor_table).
 
 ```:text
 $ ./search2 4 30 1 -i nC3_64k-64bit-sort.dat
@@ -332,7 +332,7 @@ From the coefficients, Σ c_n arctan(u_n/x_n) is computed in long double, divide
 The main thread makes the leading parts of the combinations (depth-2 primes; depth-1 primes for the heavy parts that start with small primes) as JOBs and hands them to the worker threads. Each worker thread chooses the remaining primes of its JOB and writes the relations it finds to its own file.
 
 # 5. Factor tables
-For the bundled factor tables and their data format, see the [README_en.md in the parent directory](../README_en.md).
+For the details of the bundled factor tables nC3-e2-p32-m65536.dat and nC3_64k-64bit-sort.dat, their mathematical meaning, and the data format, see the [README_en.md in the parent directory](../README_en.md).
 
 ## 5.1. Specifications specific to this program
 

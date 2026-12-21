@@ -8,7 +8,7 @@ Last updated: December 18, 2026 (JST)
 pell4n1 makes factorization tables of integers of the form x²+1, used to search for arctan formulas for π (Machin-like formulas).
 The tables are used by AtanList, a separate program.
 
-For the details of the algorithm, see the references in the [README_en.md in the parent directory](../README_en.md#section2-4). It is Størmer's method.
+For the details of the algorithm, see the references in the [README_en.md in the parent directory](../README_en.md#pell). It is Størmer's method.
 
 For x ≥ 2, the program searches for the x such that the prime factors of x²+1 are only 2 and primes of the form 4n+1,
 using the minimal solutions of the Pell equation x² − D y² = −1 (obtained from the continued fraction of √D).
